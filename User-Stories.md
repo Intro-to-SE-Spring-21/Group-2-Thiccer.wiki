@@ -13,6 +13,8 @@ I would like to be able to type text into a text box and share it on the website
 I would like that to be viewable on the website.
 
 
+***
+
 
 
 # User Story #2: Like a tweet
