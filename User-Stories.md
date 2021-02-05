@@ -6,6 +6,7 @@
 
 ### Risk: MODERATE
 
+## Story:
 As user, I want to post a tweet so that my followers can see it.
 
 # User Story Two: Like a tweet
@@ -13,6 +14,7 @@ As user, I want to post a tweet so that my followers can see it.
 ### Priority: HIGH
 ### Risk: MODERATE
 
+## Story:
 As user, I would like to like my followers' tweets and for my followers to like my tweets.
 
 # User Story Three: Follow a User
@@ -20,6 +22,7 @@ As user, I would like to like my followers' tweets and for my followers to like 
 ### Priority: HIGH
 ### Risk: MODERATE
 
+## Story:
 As user, I would like to follow other users and for other users to follow me.
 
 # User Story Four: Login 
@@ -27,6 +30,7 @@ As user, I would like to follow other users and for other users to follow me.
 ### Priority: HIGH
 ### Risk: HIGH
 
+## Story:
 As user, I would like to login to my account with a custom username and custom secure password.
 
 # User Story Five: Search
@@ -34,6 +38,7 @@ As user, I would like to login to my account with a custom username and custom s
 ### Priority: MODERATE
 ### Risk: MODERATE
 
+## Story:
 As a user, I would like to be able to search for posts and other users.
 
 # User Story Six: Recommended Posts
@@ -41,4 +46,5 @@ As a user, I would like to be able to search for posts and other users.
 ### Priority: LOW
 ### Risk: MODERATE
 
+## Story:
 As user, I would like posts to be on my homepage from people that follow.
