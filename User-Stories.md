@@ -8,6 +8,9 @@
 
 ## Story:
 As user, I want to post a tweet so that my followers can see it.
+## Sub Story:
+I would like to be able to type text into a text box and share it on the website.
+I would like that to be viewable on the website.
 
 # User Story Two: Like a tweet
 ### Story Points: 5
@@ -16,6 +19,11 @@ As user, I want to post a tweet so that my followers can see it.
 
 ## Story:
 As user, I would like to like my followers' tweets and for my followers to like my tweets.
+## Sub Story:
+I would like to be able to like a posts.
+I would like to be able to have my posts liked.
+I would like to be able to view my liked posts.
+I would like to be able to see who liked my posts.
 
 # User Story Three: Follow a User
 ### Story Points: 3
@@ -24,6 +32,10 @@ As user, I would like to like my followers' tweets and for my followers to like 
 
 ## Story:
 As user, I would like to follow other users and for other users to follow me.
+## Sub Story:
+I would like to be able to follow / unfollow a user. 
+I would like for my followers to be able to easily access my posts.
+I would like to easily view peoples posts who I follow. 
 
 # User Story Four: Login 
 ### Story Points: 8
@@ -32,6 +44,9 @@ As user, I would like to follow other users and for other users to follow me.
 
 ## Story:
 As user, I would like to login to my account with a custom username and custom secure password.
+## Sub Story:
+I would like to be able to log in and have all my actions saved.
+I would like to be able to log out. 
 
 # User Story Five: Search
 ### Story Points: 5
@@ -40,6 +55,8 @@ As user, I would like to login to my account with a custom username and custom s
 
 ## Story:
 As a user, I would like to be able to search for posts and other users.
+## Sub Story:
+I would like to have a easy to access search box that shows suggestions. 
 
 # User Story Six: Recommended Posts
 ### Story Points: 3
@@ -48,3 +65,5 @@ As a user, I would like to be able to search for posts and other users.
 
 ## Story:
 As user, I would like posts to be on my homepage from people that follow.
+## Sub Story:
+I would like to be able to see posts that would interest me on my home page. 
