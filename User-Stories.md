@@ -11,11 +11,11 @@ As user, I want to post a tweet so that my followers can see it.
 ## Sub Story:
 I would like to be able to type text into a text box and share it on the website.
 I would like that to be viewable on the website.
-
-
+ 
+ 
 ***
-
-
+ 
+ 
 
 # User Story #2: Like a tweet
 ### Story Points: 5
