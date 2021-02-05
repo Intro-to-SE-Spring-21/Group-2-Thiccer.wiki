@@ -39,6 +39,7 @@ I would like to be able to see who liked my posts.
 * Likening will add that users uid to the liked column on the database for the post.
 * Display Number of likes.
 
+***
 
 # User Story #3: Follow a User
 ### Story Points: 3
@@ -57,6 +58,8 @@ I would like to easily view peoples posts who I follow.
 * Following that user will add your UID to their Followers in the database.
 * Following a user will add their UID to your followed in the database.
 
+***
+
 # User Story #4: Login 
 ### Story Points: 8
 ### Priority: HIGH
@@ -72,6 +75,7 @@ I would like to be able to log out.
 * Create a page for users to create an account. ( User name + password + password conformation) 
 * Create a login page
 * When a user creates an account add user in the database with a generated UID.
+***
 
 # User Story #5: Search
 ### Story Points: 5
@@ -86,6 +90,8 @@ I would like to have a easy to access search box that shows suggestions.
 ## Task Breakdown:
 * add a search bar
 * allow users to type something in and preform sql query based on input.
+
+***
 
 # User Story #6: Recommended Posts
 ### Story Points: 3
