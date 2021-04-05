@@ -30,8 +30,9 @@ previous uncertainties with regard to the interface.
 
 ● Clarified tasks and scheduled upcoming team meetings
 
+***
 
-((*2/10/21 Meeting*))
+2/10/21 Meeting
 
 In the opening, members reviewed the status of objectives that were assigned in the past meeting. Output is either confirmed or marked for additional edits.
 Both action items, user stories and the wiki were fulfilled.
@@ -39,3 +40,19 @@ Both action items, user stories and the wiki were fulfilled.
 All members were present for the meeting and approved the agenda for the following week. This includes implementing a like and post function
 
 Brief meeting, adjourned quickly, rescheduled for next Friday at 2pm
+
+***
+
+2/24/21 Meeting
+
+The like function implementation that was previously assigned marked, ongoing. Wiki action accomplished. 
+
+Focus of this meeting is resolving issues around the "like" function, and priority moved to profile display and main profile page 
+
+
+3/3/21 meeting
+
+Previous issues with the like function performing as intended, and issues are closed. 
+Issues with the like function pertained to variable handling. Variables inside components assigned global automatically. every time a new like is created it puts an id inside a post as a class name before the like button so whenever you click the like button it gets the variable of the like button which tells the database so you have to do that to each button
+
+The website's overall aesthetic has been improved with css and will continue to be further refined throughout the process.
