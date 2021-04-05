@@ -12,3 +12,5 @@ If there is time I will concede the api into the website. I wanted to use next.j
 
 
 If it is your first time running the code. On both folder locations type `npm install` before trying to start or run dev.
+
+If you are having issues still. Try `npm uninstall` then `npm install`
